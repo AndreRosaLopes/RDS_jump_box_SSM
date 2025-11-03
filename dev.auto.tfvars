@@ -1,0 +1,5 @@
+database_name         = "test"
+master_username       = "admin123"
+master_password       = "admin123"
+environment           = "dev"
+instance_type_bastion = "t3a.nano"

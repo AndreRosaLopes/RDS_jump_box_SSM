@@ -1,0 +1,29 @@
+# === Terraform local files ===
+*.tfstate
+*.tfstate.*
+
+# Local-only Terraform directories
+.terraform/
+.terraform.lock.hcl
+.terraform.tfstate.backup
+*.plan
+
+# excalidraw specific files
+*.excalidraw
+
+# personal notes
+private/
+
+# === Sensitive or environment files ===
+.env
+.env*
+
+# === Terraform output files ===
+output.json
+terraform.tfplan
+terraform.tfstate.backup
+
+# === Optional: exclude specific local files you generate ===
+params.json
+# dev.auto.tfvars
+# prod.tfvars
